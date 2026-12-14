@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A filterable product catalog template using a collection of color palettes.">
+  <title>Field Supply | Product Catalog Template</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --text: #f4f1f7;
+      --muted: #beb5c8;
+      --accent: #d8c3fb;
+      --rule: #3b3445;
+      font-family: system-ui, sans-serif;
+      color: var(--text);
+      background: #090909;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { width: min(100% - 2.5rem, 65rem); margin: 0 auto; }
+    h1, h2, p { margin: 0; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    header { padding-block: 1.15rem; border-bottom: 1px solid var(--rule); color: var(--accent); font-weight: 800; letter-spacing: -.04em; }
+    main { padding-block: clamp(1.8rem, 5vw, 3.75rem); }
+    h1 { font-size: clamp(2.9rem, 7.5vw, 5.5rem); letter-spacing: -.085em; line-height: .95; }
+    p { margin-top: .55rem; line-height: 1.45; color: var(--muted); }
+    .filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-block: 1.15rem; }
+    .filters button { min-height: 2.75rem; padding: .4rem .95rem; border: 1px solid #766885; border-radius: 999px; background: #17141d; color: inherit; font: inherit; cursor: pointer; }
+    .filters button:hover { border-color: var(--accent); }
+    .filters button[aria-pressed="true"] { color: #1c1329; background: var(--accent); border-color: var(--accent); font-weight: 700; }
+    .catalog { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+    article { overflow: hidden; border: 1px solid var(--rule); border-radius: .65rem; background: #17141d; }
+    article div:last-child { padding: .8rem; }
+    .swatch { aspect-ratio: 1.62; }
+    .blue { background: linear-gradient(90deg, #242d49 33.33%, #586d9e 33.33% 66.66%, #c7d5f5 66.66%); }
+    .clay { background: linear-gradient(90deg, #814842 33.33%, #d89172 33.33% 66.66%, #f3d5b5 66.66%); }
+    .moss { background: linear-gradient(90deg, #293a36 33.33%, #678275 33.33% 66.66%, #d2ddc7 66.66%); }
+    h2 { font-size: 1.05rem; letter-spacing: -.04em; }
+    article p { margin-top: .25rem; font-size: .875rem; }
+    @media (max-width: 530px) { .catalog { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 335px) { .catalog { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>Field Supply</header>
+  <main>
+    <h1>Color collections.</h1>
+    <p>A sample catalog of palettes for print and web projects.</p>
+    <div class="filters" role="group" aria-label="Filter palettes">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="cool" aria-pressed="false">Cool</button>
+      <button type="button" data-filter="warm" aria-pressed="false">Warm</button>
+    </div>
+    <div class="catalog">
+      <article data-category="cool"><div class="swatch blue" aria-hidden="true"></div><div><h2>Blue Hour</h2><p>Navy, slate, and soft blue.</p></div></article>
+      <article data-category="warm"><div class="swatch clay" aria-hidden="true"></div><div><h2>Clay Light</h2><p>Brick, peach, and warm cream.</p></div></article>
+      <article data-category="cool"><div class="swatch moss" aria-hidden="true"></div><div><h2>Moss Study</h2><p>Forest, sage, and pale green.</p></div></article>
+    </div>
+  </main>
+  <script>
+    const filters = document.querySelectorAll('[data-filter]');
+    const products = document.querySelectorAll('[data-category]');
+    for (const button of filters) {
+      button.addEventListener('click', () => {
+        const { filter } = button.dataset;
+        for (const item of filters) item.setAttribute('aria-pressed', String(item === button));
+        for (const product of products) product.hidden = filter !== 'all' && product.dataset.category !== filter;
+      });
+    }
+  </script>
+</body>
+</html>

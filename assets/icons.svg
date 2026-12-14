@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="mark" viewBox="0 0 32 32">
+    <path d="M27.2 5 22.8 10.4H13.4C11.3 10.4 10.1 11.5 10.1 12.9 10.1 14.2 11.1 14.7 13 14.7L19.2 13.8C24.95 12.96 28.55 15.72 28.55 20.05 28.55 24.38 24.96 27 20.38 27H4.8L9.2 21.6H18.6C20.7 21.6 21.9 20.5 21.9 19.1 21.9 17.8 20.9 17.3 19 17.3L12.8 18.2C7.05 19.04 3.45 16.28 3.45 11.95 3.45 7.62 7.04 5 11.62 5Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="up-right" viewBox="0 0 24 24"><path d="M5.5 18.5 18.5 5.5M6.8 5.5h11.7v11.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3.8v16.4m-6.2-6.4 6.2 6.4 6.2-6.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 20.2V3.8m-6.2 6.4L12 3.8l6.2 6.4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M20 12H4m6.4-6.2L4 12l6.4 6.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M4 12h16m-6.4-6.2L20 12l-6.4 6.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="grid" viewBox="0 0 20 20"><path d="M2 2h6v6H2zm10 0h6v6h-6zM2 12h6v6H2zm10 0h6v6h-6z" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.2" y="4.8" width="19.6" height="14.4" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.55"/><path d="m3.3 6.3 8.7 6.6 8.7-6.6" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="whatsapp" viewBox="0 0 24 24"><path d="M20.7 7.6A9.5 9.5 0 0 0 3.05 14.8L2 22l6.7-1.75a9.5 9.5 0 0 0 12-12.65Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M8.2 6.9c-.4 0-1.25.35-1.36 1.58-.11 1.1.45 2.8 2.82 5.11 2.36 2.31 4.65 3.1 5.77 2.66 1.02-.4 1.37-1.11 1.42-1.72.02-.26-.07-.47-.33-.63l-1.87-.92c-.23-.11-.42-.1-.59.11l-.87 1.02c-.98-.4-2.61-1.52-3.5-2.95l.72-.99c.13-.2.14-.4.03-.64l-.9-2.15c-.13-.3-.31-.48-.64-.48Z" fill="currentColor"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+</svg>
