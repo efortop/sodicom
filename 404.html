@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a0f">
+  <meta name="robots" content="noindex">
+  <title>Page not found | Sodicom</title>
+  <link rel="icon" type="image/svg+xml" href="/sodicom/assets/favicon.svg">
+  <link rel="stylesheet" href="/sodicom/assets/portfolio.css">
+  <script src="/sodicom/assets/language.js" defer></script>
+  <script src="/sodicom/assets/snowfall.js" defer></script>
+  <script src="/sodicom/assets/motion.js" defer></script>
+</head>
+<body class="not-found">
+  <canvas class="snowfall" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="/sodicom/" aria-label="Sodicom home" data-i18n-label="brand" data-site-route>
+        <svg class="brand-mark" aria-hidden="true"><use href="/sodicom/assets/icons.svg#mark"></use></svg>
+        <span>Sodicom</span>
+      </a>
+      <div class="language-picker" hidden>
+        <span class="language-code" aria-hidden="true">EN</span>
+        <svg class="icon language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <select aria-label="Language" data-i18n-label="language">
+          <option value="en" lang="en">English</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="it" lang="it">Italiano</option>
+        </select>
+      </div>
+    </div>
+  </header>
+  <main class="error-page wrap" id="main" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb" data-i18n-label="breadcrumb">
+      <ol>
+        <li><a href="/sodicom/" data-i18n="home" data-site-route>Home</a></li>
+        <li aria-current="page" data-i18n="notFound">Page not found</li>
+      </ol>
+    </nav>
+    <section class="error-content" aria-labelledby="error-title">
+      <p class="error-code" aria-hidden="true">404</p>
+      <h1 id="error-title" data-i18n="notFound">Page not found</h1>
+      <p data-i18n="errorDescription">Return to the homepage to see how I build websites, try the demos or get in touch.</p>
+      <a class="button primary" href="/sodicom/" data-i18n="backHome" data-site-route>Back to home</a>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <span>Sodicom · 2026</span>
+    <button class="motion-toggle" type="button" data-i18n="pauseSnow" hidden>Pause snowfall</button>
+  </footer>
+</body>
+</html>

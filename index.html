@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0a0f">
+  <meta name="description" content="Sodicom builds custom websites for businesses, from planning and design to development, testing and launch.">
+  <meta property="og:title" content="Sodicom | Websites from planning to launch">
+  <meta property="og:description" content="Sodicom builds custom websites for businesses, from planning and design to development, testing and launch.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://efortop.github.io/sodicom/">
+  <meta property="og:image" content="https://efortop.github.io/sodicom/assets/rei-night.webp">
+  <title>Sodicom | Websites from planning to launch</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/portfolio.css">
+  <link rel="preload" as="image" href="assets/rei-night.webp">
+  <script src="assets/loading.js" defer></script>
+  <script src="assets/language.js" defer></script>
+  <script src="assets/gaze.js" defer></script>
+  <script src="assets/snowfall.js" defer></script>
+  <script src="assets/section-trail.js" defer></script>
+  <script src="assets/template-preview.js" defer></script>
+  <script src="assets/motion.js" defer></script>
+  <script src="assets/liquid-effects.js" defer></script>
+</head>
+<body id="top">
+  <div class="site-loader" hidden>
+    <div class="loader-brand">
+      <span class="loader-word">Sodicom</span>
+      <div class="loader-track" role="progressbar" aria-label="Loading Sodicom" aria-valuenow="0" data-i18n-label="siteLoading"></div>
+    </div>
+    <canvas class="loader-petals" aria-hidden="true"></canvas>
+  </div>
+  <div class="liquid-logo-stage" aria-hidden="true">
+    <svg viewBox="0 0 32 32"><use href="assets/icons.svg#mark"></use></svg>
+    <canvas></canvas>
+  </div>
+  <canvas class="snowfall" aria-hidden="true"></canvas>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Sodicom home" data-i18n-label="brand">
+        <svg class="brand-mark" aria-hidden="true"><use href="assets/icons.svg#mark"></use></svg>
+        <span>Sodicom</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-label="navigation">
+        <a href="#templates" data-i18n="templates">Demos</a>
+        <a class="nav-wide" href="#services" data-i18n="services">Services</a>
+        <a class="nav-wide" href="#process" data-i18n="process">Process</a>
+      </nav>
+      <a class="button header-contact glass-control" href="#contact"><span data-i18n="contact">Contact</span></a>
+      <div class="language-picker glass-control" hidden>
+        <span class="language-code" aria-hidden="true">EN</span>
+        <svg class="icon language-chevron" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <select aria-label="Language" data-i18n-label="language">
+          <option value="en" lang="en">English</option>
+          <option value="ru" lang="ru">Русский</option>
+          <option value="it" lang="it">Italiano</option>
+        </select>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <nav class="breadcrumbs section-trail" aria-label="Breadcrumb" data-i18n-label="breadcrumb" hidden>
+      <ol class="wrap">
+        <li><a href="#top" data-i18n="home">Home</a></li>
+        <li aria-current="location"></li>
+      </ol>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-frame wrap">
+        <div class="hero-copy">
+          <div class="hero-emblem" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><use href="assets/icons.svg#mark"></use></svg>
+          </div>
+          <h1 id="intro-title" class="glass-wordmark">Sodicom<span>.</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">Business websites from planning to launch.</p>
+          <div class="hero-actions">
+            <a class="button primary hero-action glass-control" href="#contact"><span data-i18n="discussSite">Discuss your project</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"></use></svg></a>
+            <a class="button secondary" href="#templates" data-i18n="browseTemplates">View demos</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+        <svg class="portrait-backdrop" width="1440" height="960" viewBox="0 0 1440 960" aria-hidden="true">
+          <use href="#rei-print"/>
+        </svg>
+        <div class="hero-orbit" aria-hidden="true">
+          <img class="hero-chain" src="assets/white-chain.webp" width="1080" height="1080" alt="" decoding="async">
+          <canvas class="hero-chain-scene"></canvas>
+        </div>
+        <svg id="rei-portrait" class="portrait-scene" width="1440" height="960" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Fan art of Rei Ayanami in front of a red circle" data-i18n-label="portrait">
+          <defs>
+            <image id="rei-print" href="assets/rei-night.webp" x="0" y="0" width="1440" height="960"/>
+            <clipPath id="rei-silhouette">
+              <!-- Outer contour of the head and shoulders in rei-night.webp. -->
+              <path d="M719 42Q693 17 654 9Q686 18 706 37C670 26 626 30 591 52C550 67 513 95 484 127C452 162 428 208 414 251C393 280 379 312 377 349Q388 326 394 324C382 369 388 411 412 455Q403 427 405 410C416 460 435 498 470 539Q463 528 461 513C477 563 507 596 551 617Q541 606 541 599C557 624 581 637 609 648Q604 639 600 631L619 647L600 668L602 700L593 732Q576 754 551 765L523 773Q503 776 478 789Q410 769 371 782C324 787 290 824 269 867Q247 897 239 954L236 974H1191L1186 930Q1185 895 1172 871C1152 823 1114 784 1072 781Q1028 779 965 798L912 775Q878 763 858 745L842 720L835 679L830 666Q818 653 812 650L829 627Q828 640 824 649Q858 638 885 609L878 625Q920 606 947 557L942 576Q974 536 990 488L986 508Q1005 477 1014 435L1011 453Q1044 414 1038 373Q1046 383 1044 402C1053 347 1042 298 1027 255C1015 205 982 153 949 125C922 88 875 65 842 48C809 30 781 26 754 37Q767 19 792 10Q751 20 732 36Q740 22 760 15Q735 23 719 42Z"/>
+            </clipPath>
+            <mask id="chain-occlusion" x="0" y="0" width="1" height="1" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox" style="mask-type:luminance">
+              <rect width="1" height="1" fill="white"/>
+              <!-- Account for the orbit layer extending 11% above the portrait. -->
+              <g transform="translate(0 .099099) scale(.000694444 .000938438)">
+                <rect width="1440" height="960" fill="black" clip-path="url(#rei-silhouette)"/>
+              </g>
+            </mask>
+            <clipPath id="eye-left"><path d="M571 383C581 375 595 368 610 368C629 367 644 376 659 389C650 404 634 415.5 616 415.5C595 415 580 406 571 390Z"/></clipPath>
+            <clipPath id="eye-right"><path d="M781 389C795 374 809 367 827 368C843 368 860 375 869 383C866 400 846 415.5 823 415.5C805 416 790 405 781 389Z"/></clipPath>
+            <clipPath id="iris-left"><path d="M594.7 383C594.7 367 602 360.5 616.5 360.5C632 360.5 639.5 368 639.5 384C639.5 400 629.2 414 617.3 414C605 414 594.7 398.5 594.7 383Z"/></clipPath>
+            <clipPath id="iris-right"><path d="M800.4 383C800.4 368 808 360.5 822.2 360.5C837.3 360.5 844.7 367 844.7 383C844.7 399 834 414 822.2 414C810.2 414 800.4 398.5 800.4 383Z"/></clipPath>
+            <linearGradient id="sclera" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop offset="0" stop-color="#e3dcd6"/><stop offset=".42" stop-color="#f8f3ee"/><stop offset="1" stop-color="#f8f3ed"/>
+            </linearGradient>
+          </defs>
+          <use href="#rei-print" clip-path="url(#rei-silhouette)"/>
+          <g class="moving-eyes" aria-hidden="true">
+            <g clip-path="url(#eye-left)">
+              <rect x="570" y="360" width="92" height="60" fill="url(#sclera)"/>
+              <g class="iris"><use href="#rei-print" clip-path="url(#iris-left)"/></g>
+            </g>
+            <g clip-path="url(#eye-right)">
+              <rect x="779" y="360" width="92" height="60" fill="url(#sclera)"/>
+              <g class="iris"><use href="#rei-print" clip-path="url(#iris-right)"/></g>
+            </g>
+          </g>
+        </svg>
+        </figure>
+      </div>
+    </section>
+    <section class="templates wrap" id="templates" aria-labelledby="templates-title">
+      <div class="section-heading heading-split">
+        <h2 id="templates-title" data-i18n="templatesTitle">Website demos</h2>
+        <p data-i18n="templatesDescription">Try the inquiry form on a service page, then browse a catalog with category filters.</p>
+      </div>
+      <div class="template-grid">
+        <article class="template-card">
+          <div class="template-media"><img src="assets/studio-landing-preview.webp" width="816" height="496" alt="" decoding="async"></div>
+          <div class="template-details">
+            <div class="template-title">
+              <h3 id="studio-template" data-i18n="studioTitle">Design studio website</h3>
+              <span class="template-language" id="studio-language" lang="ru">Русский</span>
+            </div>
+            <p data-i18n="studioDescription">See how a single page explains what the studio offers and gives visitors a way to send an inquiry.</p>
+            <a class="button secondary template-preview-link" href="assets/studio-landing.html" aria-describedby="studio-template studio-language"><span data-i18n="preview">Open demo</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+          </div>
+        </article>
+        <article class="template-card">
+          <div class="template-media"><img src="assets/product-catalog-preview.webp" width="816" height="496" alt="" decoding="async"></div>
+          <div class="template-details">
+            <div class="template-title">
+              <h3 id="catalog-template" data-i18n="catalogTitle">Filterable catalog</h3>
+              <span class="template-language" id="catalog-language" lang="en">English</span>
+            </div>
+            <p data-i18n="catalogDescription">Switch between categories and compare the items on each card.</p>
+            <a class="button secondary template-preview-link" href="assets/product-catalog.html" aria-describedby="catalog-template catalog-language"><span data-i18n="preview">Open demo</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#up-right"></use></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="services wrap" id="services" aria-labelledby="services-title">
+      <div class="section-heading heading-split">
+        <h2 id="services-title" data-i18n="servicesTitle">A site built for your business</h2>
+        <p data-i18n="servicesDescription">I handle planning, design, development and launch. We agree on the scope, timeline and price before work begins.</p>
+      </div>
+      <dl class="service-list">
+        <div><dt data-i18n="landingService">Landing page</dt><dd data-i18n="landingDescription">Present a service, event or offer on one page with a form that sends inquiries to you.</dd></div>
+        <div><dt data-i18n="catalogService">Product catalog</dt><dd data-i18n="catalogServiceDescription">Organize your products into categories with details and a clear way to order or ask a question.</dd></div>
+        <div><dt data-i18n="bookingService">Booking website</dt><dd data-i18n="bookingServiceDescription">Show your services, prices and work, then let clients request an appointment online.</dd></div>
+      </dl>
+    </section>
+    <section class="process wrap" id="process" aria-labelledby="process-title">
+      <div class="section-heading">
+        <h2 id="process-title" data-i18n="processTitle">How I build your site</h2>
+      </div>
+      <ol class="process-list" role="list">
+        <li><h3 data-i18n="brief">Goals and structure</h3><p data-i18n="briefDescription">We discuss your business, who the site is for and what visitors should be able to do. I suggest the pages and features to include.</p></li>
+        <li><h3 data-i18n="design">Page design</h3><p data-i18n="designDescription">I show you how the pages will look on phones and desktops and incorporate your feedback before building them.</p></li>
+        <li><h3 data-i18n="development">Development</h3><p data-i18n="developmentDescription">I build the responsive pages and set up the forms, catalog or booking features we agreed on.</p></li>
+        <li><h3 data-i18n="testing">Testing and launch</h3><p data-i18n="testingDescription">I test links, forms and the mobile version. Then I publish the site on your domain and walk you through it.</p></li>
+      </ol>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner wrap">
+        <h2 id="contact-title" data-i18n="contactTitle">Let’s talk about your site</h2>
+        <p data-i18n="contactDescription">Tell me what your business does and what you need the site to do. I’ll suggest a format and give you an idea of cost and timing.</p>
+        <div class="contact-links">
+          <a class="button primary" href="https://wa.me/77064213472" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#whatsapp"></use></svg>
+            WhatsApp
+          </a>
+          <a class="button secondary" href="mailto:tanusazunusova@gmail.com">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#mail"></use></svg>
+            <span data-i18n="email">Send an email</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer wrap">
+    <div class="footer-credit">
+      <span>Sodicom · 2026</span>
+      <small data-i18n="portraitCredit">Rei Ayanami · fan art</small>
+    </div>
+    <div class="footer-links">
+      <button class="motion-toggle" type="button" data-i18n="pauseSnow" hidden>Pause snowfall</button>
+      <a id="site-download" href="Sodicom.html" download="Sodicom.html"><span data-i18n="downloadSite">Download site</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#down"></use></svg></a>
+      <a href="#top"><span data-i18n="backTop">Back to top</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#up"></use></svg></a>
+    </div>
+  </footer>
+  <dialog class="template-dialog" aria-labelledby="template-preview-title">
+    <div class="template-dialog-header">
+      <h2 id="template-preview-title" data-i18n="previewTitle">Project demo</h2>
+      <form method="dialog"><button class="button secondary" type="submit" data-i18n="closePreview">Close preview</button></form>
+    </div>
+    <iframe title="Project demo" sandbox="allow-scripts allow-forms"></iframe>
+  </dialog>
+</body>
+</html>
