@@ -90,11 +90,6 @@
       const distanceToDock = y + start.height / 2 - (end.top + end.height / 2);
       header.style.setProperty('--brand-anchor-opacity', clamp((distanceToDock - 60) / 45));
       document.body.classList.toggle('logo-docked', travel >= 1);
-      const value = turn.toFixed(5);
-      if (stage.dataset.progress !== value) {
-        stage.dataset.progress = value;
-        stage.dispatchEvent(new Event('sodicom:logo-scroll'));
-      }
     } else {
       document.body.classList.remove('logo-docked');
       header.style.removeProperty('--brand-anchor-opacity');

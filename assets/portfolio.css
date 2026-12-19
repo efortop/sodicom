@@ -117,12 +117,10 @@ button.button { font-family: inherit; cursor: pointer; }
 .hero-emblem, .liquid-logo-stage { width: clamp(4rem, 9vw, 7.25rem); aspect-ratio: 1; color: #fff; }
 .hero-emblem { position: relative; margin: 0 0 .45rem -.65rem; }
 .liquid-logo-stage { position: fixed; z-index: 6; top: 0; left: 0; visibility: hidden; pointer-events: none; }
-.hero-emblem svg, .liquid-logo-stage svg, .liquid-logo-stage canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
-.hero-emblem svg, .liquid-logo-stage svg, .liquid-logo-stage canvas { filter: drop-shadow(0 0 2px #eef9ffb8) drop-shadow(0 0 10px #8fc8ff88); }
+.hero-emblem svg, .liquid-logo-stage svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; filter: drop-shadow(0 0 2px #eef9ffb8) drop-shadow(0 0 10px #8fc8ff88); }
 .liquid-logo-stage svg { transform: perspective(250px) rotateY(var(--logo-angle, 0deg)); }
-.liquid-logo-stage canvas { visibility: hidden; }
-.logo-motion .liquid-logo-stage, .logo-motion .liquid-logo-stage[data-rendered="true"] canvas { visibility: visible; }
-.logo-motion .liquid-logo-stage[data-rendered="true"] svg, .logo-motion .hero-emblem svg, .logo-docked .brand-mark { visibility: hidden; }
+.logo-motion .liquid-logo-stage { visibility: visible; }
+.logo-motion .hero-emblem svg, .logo-docked .brand-mark { visibility: hidden; }
 .hero h1 { margin-left: -.056em; font-size: clamp(4.8rem, 11.9vw, 11.6rem); font-weight: 800; letter-spacing: -.075em; line-height: .94; }
 .hero h1 span { color: #dbc4ff; }
 @supports (background-clip: text) {
@@ -252,38 +250,6 @@ body:has(.template-dialog[open]) { overflow: hidden; }
   .hero h1 { font-size: 3.5rem; }
 }
 
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .brand-mark, .liquid-logo-stage svg {
-    transform-origin: 50% 68%;
-    transition: opacity .38s var(--ease), scale .55s var(--ease), translate .55s var(--ease);
-  }
-  .brand:hover .brand-mark, .liquid-logo-stage[data-melting] svg {
-    opacity: 0;
-    scale: .26 1.35;
-    translate: 0 35%;
-  }
-  .brand::after, .liquid-logo-stage::after {
-    content: "";
-    position: absolute;
-    top: 46%;
-    left: 20%;
-    width: 60%;
-    height: 36%;
-    pointer-events: none;
-    opacity: 0;
-    background: radial-gradient(ellipse 4% 11% at 23% 48%, #f4fbff 0 70%, transparent 100%),
-      radial-gradient(ellipse 5% 15% at 49% 67%, #fff 0 70%, transparent 100%),
-      radial-gradient(ellipse 3% 8% at 72% 39%, #eaf7ff 0 68%, transparent 100%);
-  }
-  .brand::after { left: .17em; width: .8em; filter: opacity(var(--brand-anchor-opacity, 1)); }
-  .brand:hover::after, .liquid-logo-stage[data-melting]::after { animation: logo-drip .62s ease-in both; }
-  .logo-docked .brand::after { display: none; }
-  @keyframes logo-drip {
-    0%, 18% { opacity: 0; translate: 0 5%; }
-    42% { opacity: .88; }
-    100% { opacity: 0; translate: 0 105%; }
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
   @keyframes open-preview {
     from { opacity: .45; }
@@ -311,7 +277,7 @@ body:has(.template-dialog[open]) { overflow: hidden; }
 }
 @media (prefers-reduced-transparency: reduce), (forced-colors: active) {
   .hero-orbit { opacity: 1; }
-  .brand-mark, .hero-emblem svg, .liquid-logo-stage svg, .liquid-logo-stage canvas, .hero-chain, .hero-chain-scene { filter: none; }
+  .brand-mark, .hero-emblem svg, .liquid-logo-stage svg, .hero-chain, .hero-chain-scene { filter: none; }
   .glass-control, .glass-control:hover, .glass-control:focus-within { color: var(--ink); background: #241d2d; }
   .liquid-lens { display: none; }
   .hero .glass-wordmark { color: var(--ink); background: none; -webkit-text-stroke: 0; filter: none; }
